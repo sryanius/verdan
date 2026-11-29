@@ -14,10 +14,13 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <link rel="apple-touch-icon" href="./apple-touch-icon.png">
   <link rel="manifest" href="./manifest.webmanifest">
-  <script type="module" crossorigin src="./assets/index-_tikLiUL.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CmAJPWZq.css">
+  <script type="module" crossorigin src="./assets/index-Bf36UGfo.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DeRBwC9A.css">
 </head>
 <body>
+  <!-- 게임이 뜨기 전에 보이는 화면(스크립트·글꼴을 받는 동안). 첫 화면이 뜨면 main.ts 가 치운다 -->
+  <style>html,body{background:#7cc8ff;height:100%;margin:0}#boot{z-index:1;color:#2f3760;background:linear-gradient(#6fc3ff 0%,#c8ecff 60%,#fff4d9 100%);flex-direction:column;justify-content:center;align-items:center;gap:18px;font-family:system-ui,Malgun Gothic,sans-serif;transition:opacity .3s;display:flex;position:fixed;inset:0}#boot b{letter-spacing:-.02em;color:#fff;text-shadow:-2px -2px #3559c9,2px -2px #3559c9,-2px 2px #3559c9,2px 2px #3559c9,0 5px #24418f;font-size:30px;font-weight:800}#boot i{border:4px solid #ffffff8c;border-top-color:#fff;border-radius:50%;width:34px;height:34px;animation:.9s linear infinite bootspin}#boot span{opacity:.8;font-size:13px;font-weight:600}@keyframes bootspin{to{transform:rotate(360deg)}}</style>
+  <div id="boot"><b>베르단 쟁탈전</b><i></i><span>불러오는 중…</span></div>
   <div id="app"></div>
 </body>
 </html>
