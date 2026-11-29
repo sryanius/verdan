@@ -1,0 +1,15 @@
+{
+  "name": "베르단 쟁탈전",
+  "short_name": "베르단 쟁탈전",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#7cc8ff",
+  "theme_color": "#7cc8ff",
+  "icons": [
+    { "src": "./apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
+    { "src": "./art/bg/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

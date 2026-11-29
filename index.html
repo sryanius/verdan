@@ -6,10 +6,10 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#3fa4ff">
 <title>베르단 쟁탈전 내려받기</title>
-<meta name="description" content="주사위를 굴려 영지를 차지하고 용병단으로 싸워 빼앗는 보드게임. 안드로이드 시험판 0.8.0">
+<meta name="description" content="주사위를 굴려 영지를 차지하고 용병단으로 싸워 빼앗는 보드게임. 안드로이드는 앱으로, 아이폰·PC 는 브라우저에서. 시험판 0.8.0">
 <meta property="og:type" content="website">
-<meta property="og:title" content="베르단 쟁탈전 — 안드로이드 시험판">
-<meta property="og:description" content="주사위를 굴려 영지를 차지하고 용병단으로 싸워 빼앗는 보드게임 · 버전 0.8.0">
+<meta property="og:title" content="베르단 쟁탈전 — 시험판">
+<meta property="og:description" content="주사위를 굴려 영지를 차지하고 용병단으로 싸워 빼앗는 보드게임 · 안드로이드 앱 / 아이폰·PC 는 브라우저에서">
 <meta property="og:image" content="https://sryanius.github.io/verdan/og.jpg">
 <meta property="og:url" content="https://sryanius.github.io/verdan/">
 <meta name="twitter:card" content="summary_large_image">
@@ -52,9 +52,14 @@
   .btn:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--go-d), 0 6px 12px rgba(10, 50, 120, .3), inset 0 2px 0 rgba(255, 255, 255, .75); }
   .btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
   .btn svg { width: 26px; height: 26px; flex: none; }
+  .btn.web { margin-top: 16px; padding: 13px 18px 11px; font-size: 19px; color: #0f4fa8; background: linear-gradient(180deg, #ffffff 0%, #eef7ff 55%, #d9ecff 100%); box-shadow: 0 5px 0 #8fbbe8, 0 12px 22px rgba(10, 50, 120, .26), inset 0 2px 0 #fff; }
+  .btn.web:active { transform: translateY(3px); box-shadow: 0 2px 0 #8fbbe8, 0 6px 12px rgba(10, 50, 120, .24), inset 0 2px 0 #fff; }
+  .btn.web svg { width: 22px; height: 22px; }
+  .btn small { font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif; font-size: 13px; font-weight: 700; opacity: .8; margin-left: 2px; }
   .meta { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 8px; list-style: none; margin: 18px 0 0; padding: 0; font-size: 14px; }
   .meta li { background: rgba(8, 52, 124, .3); border-radius: 99px; padding: 3px 12px; } .meta b { font-weight: 700; }
   .only { margin: 10px 0 0; font-size: 13px; color: #eaf6ff; opacity: .95; }
+  .share { display: inline-block; width: 15px; height: 17px; vertical-align: -3px; margin: 0 2px; }
   .edge { position: absolute; left: 0; bottom: -1px; width: 100%; height: 38px; fill: var(--bg); display: block; }
 
   /* 화면 사진 */
@@ -97,7 +102,11 @@
       안드로이드용 내려받기
     </a>
     <ul class="meta"><li>버전 <b>0.8.0</b></li><li>크기 <b>89MB</b></li><li>2026년 11월 29일</li></ul>
-    <p class="only">안드로이드 전용 · 용량이 크니 와이파이에서 받으세요</p>
+    <p class="only">앱은 안드로이드 전용 · 용량이 크니 와이파이에서 받으세요</p>
+    <a class="btn web" href="play/">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.6v12.8a1 1 0 0 0 1.5.86l10.6-6.4a1 1 0 0 0 0-1.72L9.5 4.74A1 1 0 0 0 8 5.6z"/></svg>
+      브라우저에서 바로 하기 <small>아이폰·PC</small>
+    </a>
   </div>
   <svg class="edge" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40V22c100-26 200-26 300 0s200 26 300 0 200-26 300 0 200 26 300 0v18z"/></svg>
 </header>
@@ -141,11 +150,20 @@
   </section>
 
   <section>
+    <h2>아이폰에서는</h2>
+    <div class="card"><ol class="list steps">
+      <li><b>사파리에서 «브라우저에서 바로 하기»를 누릅니다</b><span>설치 없이 바로 됩니다. 처음 열 때는 그림과 3D 모델을 받느라 조금 걸립니다.</span></li>
+      <li><b>앱처럼 쓰려면 홈 화면에 올립니다</b><span>게임이 열린 채로 사파리의 공유 단추 <svg class="share" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-label="공유"><path d="M8 11V1.5"/><path d="M4.8 4.3 8 1.2l3.2 3.1"/><path d="M5 7H2.5v9.5h11V7H11"/></svg> 를 눌러 «홈 화면에 추가»를 고릅니다. 주소 막대 없이 꽉 찬 화면으로 뜹니다.</span></li>
+      <li><b>«구글로 시작»을 권합니다</b><span>브라우저판의 기록은 그 브라우저에만 남아, 오래 안 열거나 방문 기록을 지우면 사라질 수 있습니다. 구글로 시작하면 계정에 남습니다.</span></li>
+    </ol></div>
+  </section>
+
+  <section>
     <h2>잘 안 될 때</h2>
     <div class="card">
       <details><summary>카카오톡 안에서 열었더니 안 받아져요</summary><p>화면 구석의 ⋮ 단추를 눌러 «다른 브라우저로 열기»를 고른 뒤 크롬에서 다시 눌러 주세요.</p></details>
       <details><summary>«Play 프로텍트»가 설치를 막아요</summary><p>스토어에 올리지 않은 앱이라 나오는 안내입니다. «세부정보 더보기»를 눌러 «무시하고 설치»를 고르면 됩니다.</p></details>
-      <details><summary>아이폰에서는 못 하나요?</summary><p>지금은 안드로이드 전용입니다.</p></details>
+      <details><summary>브라우저판과 앱은 뭐가 다른가요?</summary><p>같은 게임입니다. 브라우저판은 설치가 필요 없는 대신 열 때마다 파일을 받아 오고, 앱은 한 번 깔면 바로 켜집니다. 구글로 시작하면 두 쪽의 기록이 이어집니다.</p></details>
     </div>
   </section>
 </main>
